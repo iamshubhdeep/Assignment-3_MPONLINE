@@ -20,6 +20,13 @@ The objective of this project is to build a Polynomial Regression model (Degree 
 3. **Model Development**: Transformed `Level` using `PolynomialFeatures(degree=3)` and trained a `LinearRegression` model on the transformed features.
 4. **Model Evaluation**: Evaluated performance using MAE, MSE, and $R^2$ score, along with a continuous polynomial regression curve overlay.
 
+## Libraries Used
+- `pandas`
+- `numpy`
+- `matplotlib`
+- `scikit-learn`
+- `kaggle`
+
 ## Results
 - **MAE:** 70,635.25
 - **MSE:** 6,263,853,282.86
