@@ -1,27 +1,18 @@
 # Salary Prediction using Polynomial Regression
 
-**Author:** Akshat Garg  
+## Details
 
-**Registration Number:** 23BCE10641 
-
-**Application Number:** IN26011052
-
-**Batch Number:** 1A
-
-**Email ID:** akshat.23bce10641@vitbhopal.ac.in 
+- Name : Shubhdeep Singh
+- Application No. : IN26011804
+- College Reg. No. : 23BCE11460
+- Batch No. : 1(A)
+- Email Id : shubhdeep.23bce11460@vitbhopal.ac.in
 
 ## Objective
 The objective of this project is to build a Polynomial Regression model (Degree = 3) to predict employee salaries based on their position level, capturing the non-linear relationship between hierarchy and compensation.
 
 ## Dataset Link
 - [Kaggle: Position Salaries Dataset](https://www.kaggle.com/datasets/akram24/position-salaries)
-
-## Libraries Used
-- `pandas`
-- `numpy`
-- `matplotlib`
-- `scikit-learn`
-- `kaggle`
 
 ## Methodology
 1. **Data Understanding**: Inspected the dataset, verified feature types, and confirmed `Level` as the input feature and `Salary` as the target variable.
